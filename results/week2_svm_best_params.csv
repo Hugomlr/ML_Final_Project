@@ -1,0 +1,5 @@
+,value
+clf__C,1
+clf__class_weight,
+clf__kernel,linear
+select__estimator__C,0.5
