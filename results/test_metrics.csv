@@ -1,0 +1,4 @@
+,accuracy,precision,recall,f1,f2,balanced_accuracy,roc_auc,pr_auc
+Dummy (most frequent),0.6279,0.0,0.0,0.0,0.0,0.5,0.5,0.3721
+Logistic Regression (untuned),0.9884,1.0,0.9688,0.9841,0.9748,0.9844,1.0,1.0
+SELECTED: HistGradientBoosting,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
